@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eagle Tiles</title>
+</head>
+<body>
+  <div class="app">
+    <aside class="panel">
+      <h1 class="panel__title">Eagle Tiles</h1>
+      <div class="panel__section">
+        <label class="panel__label" for="layer-select">Layer</label>
+        <select class="panel__select" id="layer-select" disabled>
+          <option>Loading layers...</option>
+        </select>
+      </div>
+      <div class="panel__meta" id="layer-meta" hidden>
+        <div class="panel__meta-row" id="meta-capture" hidden>
+          <span class="panel__label">Capture date</span>
+          <span class="panel__meta-value" id="meta-capture-value"></span>
+        </div>
+        <div class="panel__meta-row" id="meta-published" hidden>
+          <span class="panel__label">Published</span>
+          <span class="panel__meta-value" id="meta-published-value"></span>
+        </div>
+      </div>
+      <div class="panel__section">
+        <span class="panel__label">Capture date</span>
+        <input class="panel__input" type="date" id="date-from" title="From">
+        <input class="panel__input" type="date" id="date-to" title="To">
+      </div>
+    </aside>
+    <main class="map-container" id="map"></main>
+  </div>
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
